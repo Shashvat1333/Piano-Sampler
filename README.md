@@ -36,7 +36,7 @@ Enclosure designed in Onshape: [View Onshape Model](https://cad.onshape.com/docu
 - **Schematic:** [Piano Sampler.kicad_sch](https://github.com/Shashvat1333/Piano-Sampler/blob/main/Piano%20Sampler.kicad_sch)
 - **Full wiring:** [Wiring Diagram.md](https://github.com/Shashvat1333/Piano-Sampler/blob/main/Wiring%20Diagram.md)
 
-<img width="1231" height="745" alt="image" src="https://github.com/user-attachments/assets/3d34e765-1810-4f9a-b2bb-7769f75a543c" />
+![Circuit schematic](<img width="1231" height="745" alt="image" src="https://github.com/user-attachments/assets/3d34e765-1810-4f9a-b2bb-7769f75a543c" />)
 
 ---
 
